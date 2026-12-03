@@ -2,7 +2,7 @@
 
 **I ship real products in series with AI agents ⚡**
 
-7 products live · iOS, Android & web — Founder of [khufu](https://go.khufu.io/c/khufu)
+8 products live · iOS, Android & web — Founder of [khufu](https://go.khufu.io/c/khufu)
 
 ---
 
@@ -14,25 +14,29 @@
       <a href="https://go.hive-tcg.app/c/hive"><img src="assets/hive-tcg.png" width="64" height="64" alt="Hive TCG"></a><br>
       <a href="https://go.hive-tcg.app/c/hive"><b>Hive TCG</b></a><br>
       <sub>Anime card battler on a hex board</sub><br>
-      <sub>iOS · Android</sub>
+      <sub>iOS · Android</sub><br>
+      <sub>🟢 Live</sub>
     </td>
     <td align="center" width="25%">
       <a href="https://api.traqio.app/c/traqio"><img src="assets/traqio.png" width="64" height="64" alt="Traqio"></a><br>
       <a href="https://api.traqio.app/c/traqio"><b>Traqio</b></a><br>
       <sub>Know which ad pays you back</sub><br>
-      <sub>Web</sub>
+      <sub>Web</sub><br>
+      <sub>🟢 Live</sub>
     </td>
     <td align="center" width="25%">
       <a href="https://go.scorizy.app/c/scorizy"><img src="assets/scorizy.png" width="64" height="64" alt="Scorizy"></a><br>
       <a href="https://go.scorizy.app/c/scorizy"><b>Scorizy</b></a><br>
       <sub>You play. Scorizy keeps score.</sub><br>
-      <sub>iOS · Android</sub>
+      <sub>iOS · Android</sub><br>
+      <sub>🟢 Live</sub>
     </td>
     <td align="center" width="25%">
-      <img src="assets/adjuge.png" width="64" height="64" alt="Adjugé !"><br>
-      <b>Adjugé !</b><br>
+      <a href="https://api.traqio.app/c/adjuge-github"><img src="assets/adjuge.png" width="64" height="64" alt="Adjugé !"></a><br>
+      <a href="https://api.traqio.app/c/adjuge-github"><b>Adjugé !</b></a><br>
       <sub>Auction board game + its app</sub><br>
-      <sub>iOS · in development</sub>
+      <sub>iOS</sub><br>
+      <sub>🟢 Live</sub>
     </td>
   </tr>
 </table>
